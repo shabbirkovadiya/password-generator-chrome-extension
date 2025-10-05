@@ -20,16 +20,24 @@ Generate strong passwords with customizable options and copy them to the clipboa
 
 ---
 
-## **Demo Screenshot**
-
-![Popup Screenshot](screenshot.png)  
-*(replace `screenshot.png` with your actual image in repo)*
-
----
-
 ## **Getting Started**
 
 ### **1. Clone the repository**
 ```bash
 git clone https://github.com/your-username/password-generator.git
-cd password-generator
+```
+
+### **2. Load Chrome Extension locally**
+
+
+Open Chrome → chrome://extensions/
+
+Turn Developer mode ON
+
+Click Load unpacked
+
+Select the build/ folder
+
+Now your Password Generator extension popup will be ready to use! ✅
+
+
