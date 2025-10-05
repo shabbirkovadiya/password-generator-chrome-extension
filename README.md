@@ -24,7 +24,7 @@ Generate strong passwords with customizable options and copy them to the clipboa
 
 ### **1. Clone the repository**
 ```bash
-git clone https://github.com/your-username/password-generator.git
+git clone https://github.com/shabbirkovadiya/password-generator-chrome-extension.git
 ```
 
 ### **2. Load Chrome Extension locally**
