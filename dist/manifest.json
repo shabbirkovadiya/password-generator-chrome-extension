@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Password Generator",
+  "version": "1.4",
+  "description": "Generate strong passwords easily",
+  "action": {
+    "default_popup": "index.html",
+    "default_icon": {
+      "16": "sk.png",
+      "48": "sk.png",
+      "128": "sk.png"
+    }
+  },
+  "permissions": ["clipboardWrite"]
+}
